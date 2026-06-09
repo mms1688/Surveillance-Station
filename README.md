@@ -1,30 +1,22 @@
-# 免责声明
+Aviso Legal (Disclaimer)
 
-本研究旨在为了学术和技术交流的目的，探讨商业软件注册限制的绕过方法。
+Este projeto foi desenvolvido exclusivamente para fins de pesquisa, estudo e intercâmbio de conhecimento técnico, com o objetivo de analisar mecanismos de licenciamento e proteção de software sob uma perspectiva acadêmica.
 
-**特别声明：**
+Declaração Importante
+Este material destina-se exclusivamente a fins educacionais, de pesquisa e aprendizado técnico, não devendo ser utilizado para atividades ilegais, violação de direitos autorais, obtenção indevida de licenças, uso comercial não autorizado ou qualquer outra finalidade que contrarie a legislação vigente.
+A disponibilização deste conteúdo não constitui incentivo, recomendação ou promoção de práticas destinadas a contornar sistemas de licenciamento, proteção de software ou restrições impostas pelos respectivos fabricantes.
+O usuário é integralmente responsável por garantir que possui todas as autorizações, licenças e permissões necessárias antes de realizar qualquer procedimento relacionado ao software mencionado neste projeto.
+Os autores, colaboradores e mantenedores deste projeto não assumem qualquer responsabilidade por danos diretos ou indiretos, perdas financeiras, interrupções de serviço, sanções legais ou quaisquer outras consequências decorrentes do uso, interpretação ou aplicação das informações aqui apresentadas.
+O uso deste material deve ocorrer em estrita conformidade com as leis locais, nacionais e internacionais aplicáveis, bem como com os termos de uso e contratos de licença estabelecidos pelos respectivos fornecedores de software.
 
-1. 本研究仅用于学术研究和技术学习，不得用于任何违法或不正当的目的，包括但不限于商业用途、侵权行为或破坏性操作。
-2. 研究成果的发布不代表对绕过方法的推广或鼓励，也不对任何由此产生的法律责任或后果承担责任。
-3. 用户应自行确保在进行任何相关操作之前，已经获得软件供应商的授权许可，并遵守所有相关法律法规。
-4. 本免责声明不适用于任何违反法律法规的行为，作者不对因使用本研究成果而产生的任何法律责任、经济损失或其他不良后果承担责任。
+Limitação de Responsabilidade
+Ao utilizar este projeto, o usuário reconhece que o faz por sua própria conta e risco, assumindo total responsabilidade por suas ações e por eventuais consequências técnicas, legais ou financeiras decorrentes de sua utilização.
 
-请使用者在使用本研究成果时，自觉遵守法律法规，并对自己的行为负责。
+Sobre o Projeto
 
----
-### 交流群
-[Telegram Group](https://t.me/+40j656PRiB41NTI1)
+Este repositório reúne estudos, análises e experimentos relacionados ao funcionamento interno do sistema de licenciamento do Surveillance Station, documentando aspectos técnicos observados durante o processo de pesquisa e desenvolvimento.
 
----
-### 请我喝杯咖啡
-If this code helps and you wish to support me:
-- [PayPal: https://paypal.me/wovow](https://paypal.me/wovow)
-
-- ![License](https://raw.githubusercontent.com/ohyeah521/Surveillance-Station/main/img/buy%20me%20coffee.jpg)
-- ![License](https://raw.githubusercontent.com/ohyeah521/Surveillance-Station/main/img/eth.png)
-- - Ethereum: 0xcD3e7014164c462c07aD2700D1206Fb586388428
--
-
+O conteúdo é disponibilizado para fins educacionais e de estudo, visando contribuir para a compreensão de arquiteturas de software, mecanismos de autenticação, validação de licenças e integração com sistemas de gerenciamento de vídeo (VMS).
 
 ## Download [Surveillance Station](https://archive.synology.com/download/Package/SurveillanceStation)
 
